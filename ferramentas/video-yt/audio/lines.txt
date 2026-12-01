@@ -1,0 +1,17 @@
+v01|Apresentamos o novo Portal do Aluno.
+v02|Tudo o que você estuda, num só lugar.
+v03|Seus cursos se organizam sozinhos. O que tem novidade vem primeiro.
+v04|Encontre qualquer aula em segundos.
+v05|Cada curso com seus módulos e o seu progresso, sempre à vista.
+v06|Assista, pause e anote. Cada anotação fica presa ao minuto exato da aula.
+v07|Provas anteriores e simulados. No modo prova, ou no modo estudo.
+v08|No final, sua nota, seu desempenho por tema e o comentário de cada questão.
+v09|Ou monte o seu próprio quiz.
+v10|Flashcards para fixar o que importa.
+v11|Um painel que mostra exatamente onde você está.
+v12|E todo o material de apoio, a um clique.
+v13|Agenda, lives, podcast e certificados. Tudo conectado.
+v14|Claro ou escuro. Do seu jeito.
+v15|E cada página tem o seu próprio tutorial.
+v16|No celular, a mesma experiência.
+v17|Portal do Aluno. Grupo Talks.

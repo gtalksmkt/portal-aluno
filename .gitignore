@@ -1,0 +1,13 @@
+# sistema
+.DS_Store
+
+# gerados / pesados (ficam só no computador)
+*.mp4
+portal-do-aluno.zip
+ferramentas/video-yt/.chrome-prof-rec*/
+ferramentas/video-yt/audio/*.wav
+ferramentas/video-yt/audio_fr/*.mp3
+ferramentas/video-yt/audio_an/
+ferramentas/video-yt/plan.json
+ferramentas/video-yt/plan2.json
+__pycache__/
